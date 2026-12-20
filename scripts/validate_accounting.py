@@ -1,7 +1,8 @@
-"""Verify seed data and article 001 independently. Run from any directory."""
+"""Verify seed data and answer-key coverage. Run from any directory."""
 import csv
 from collections import defaultdict
 from pathlib import Path
+import re
 ROOT = Path(__file__).resolve().parents[1]
 def read(name):
     with (ROOT / "data" / name).open(encoding="utf-8", newline="") as fp:
@@ -44,6 +45,16 @@ i = balances["BK-2I"]
 assert i["製品"] == 24000 and i["売上原価"] == 36000
 assert i["仕掛品"] == i["材料"] == 0
 assert (30000+20000+10000)//100 == 600
-answers = {r["id"]: int(r["answer"]) for r in read("answer-keys.csv")}
-assert answers == {"Q001-1":50000,"Q001-2":6*3500-6*2000-2000,"Q001-3":7000-3000}
-print("PASS:",len(ids),"transactions,",len(journal),"journal pairs; seed balances and 3 answers")
+answer_rows = read("answer-keys.csv")
+answers = {r["id"]: r["answer"] for r in answer_rows}
+assert len(answers) == len(answer_rows), "duplicate answer-key IDs"
+assert all(r["answer"].strip() for r in answer_rows), "empty answer-key value"
+seed_answers = {key: int(answers[key]) for key in ("Q001-1", "Q001-2", "Q001-3")}
+assert seed_answers == {"Q001-1":50000,"Q001-2":6*3500-6*2000-2000,"Q001-3":7000-3000}
+article_ids = set()
+for path in (ROOT / "blog" / "posts").glob("*.html"):
+    article_ids.update(re.findall(r'\bid="(q\d{3}-\d+)"', path.read_text(encoding="utf-8")))
+article_ids = {"Q001-" + qid.split("-", 1)[1] if qid.startswith("q001-") else qid for qid in article_ids}
+assert len(article_ids) == 215, f"expected 215 quiz IDs, found {len(article_ids)}"
+assert set(answers) == article_ids, "answer-key IDs do not match article quiz IDs"
+print("PASS:",len(ids),"transactions,",len(journal),"journal pairs; seed balances and",len(answers),"article answers")

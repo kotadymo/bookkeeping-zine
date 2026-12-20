@@ -1,0 +1,78 @@
+<!--
+記事番号: 065
+タイトル: 【簿記】売上目標から必要数量を考えよう｜目標利益・安全余裕率・高低点法・費目別精査
+ファイル名: 065-bookkeeping-target-profit.html
+パーマリンク: 065-bookkeeping-target-profit
+検索向け説明文: 高低点法で費用の変動部分を推定し、目標利益に必要な販売量と安全余裕率を計算します。
+ラベル: 簿記, 日商簿記2級, 工業簿記, 利益計画
+ステータス: 完成稿・独立校閲済み
+学習範囲: 工業簿記：目標利益・安全余裕率・高低点法・費目別精査法（2級範囲）
+適用年度: 2026年度・2027年度共通
+ケース: BK-2I / 独立演習M65
+アイキャッチ案: 工房または魔法商店の帳簿を前に考える馬木まきと卓上AIナビ。未生成。
+-->
+<div class="bookkeeping-series-article">
+
+<p>高低点法で費用の変動部分を推定し、目標利益に必要な販売量と安全余裕率を計算します。</p>
+<ul><li>高低点法で単位当たり変動費と固定費を推定する。</li><li>目標利益を達成する販売量を求める。</li><li>安全余裕率の分母と高低点法の限界を説明する。</li></ul>
+<!-- アイキャッチ挿入位置 -->
+<h2>物語：目標利益へ何個売る？</h2>
+<p>灯り石の工房は、1,000個を作った月の支援費が600,000円、400個を作った月は360,000円でした。店長は来月の目標利益を決める前に、費用のうち数量に連動する分と、期間中ほぼ一定の分を知りたいと言います。</p><p>まきは最も費用の高い月と低い月を選べばよいと思いました。ナビは金額の大小ではなく活動量の高低を使うこと、二点から求めた式は管理用の近似であり、異常な月が混ざるとゆがむことを伝えます。</p>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">高い1,000個の月と低い400個の月を使うと、費用差は240,000円、数量差は600個だね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">はい。まず単位当たり変動費を求め、どちらかの点へ戻して固定費を推定します。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">その推定を売価や目標利益と組み合わせれば、必要数量を出せそう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">そうです。ただし費目の範囲や高低点に特殊事情がないか確認し、公式試験の級別区分とも分けて扱いましょう。</p></div></div>
+</div>
+
+<h2>1. 高低点法で費用を分ける</h2>
+<p>高操業度1,000個の費用は600,000円、低操業度400個の費用は360,000円です。数量差600個に対する費用差は240,000円なので、単位当たり変動費は240,000÷600＝400円/個と推定されます。ここでは最も高い活動量と最も低い活動量を使い、金額が高い・安い月を選ぶのではありません。</p><p>高い点から固定費を求めると、600,000−400×1,000＝200,000円。低い点でも360,000−400×400＝200,000円となります。推定式は「費用＝200,000円＋400円×個数」。800個なら支援費は200,000＋400×800＝520,000円です。</p>
+<div class="table-scroll" role="region" aria-label="高低点法の計算（円）" tabindex="0"><table><caption>高低点法の計算（円）</caption><thead><tr><th scope="col">操業度</th><th scope="col">実際費用</th><th scope="col">推定変動費</th><th scope="col">推定固定費</th></tr></thead><tbody><tr><th scope="row">1,000個</th><td>600,000</td><td>400×1,000＝400,000</td><td>200,000</td></tr><tr><th scope="row">400個</th><td>360,000</td><td>400×400＝160,000</td><td>200,000</td></tr><tr><th scope="row">800個（推定）</th><td>520,000</td><td>400×800＝320,000</td><td>200,000</td></tr></tbody></table></div>
+<h2>2. 目標利益に必要な販売量</h2>
+<p>販売価格1,500円、単位当たり変動費は製造支援費400円と販売費100円の合計500円。単位当たり限界利益は1,500−500＝1,000円です。固定費は高低点法の支援費200,000円と固定販売・管理費300,000円を合わせて500,000円。税引前営業利益300,000円を目標にするなら、（500,000＋300,000）÷1,000＝800個が必要です。</p><p>800個の売上高は800×1,500＝1,200,000円。限界利益は800×1,000＝800,000円、固定費500,000円を引くと営業利益300,000円になります。推定した製造支援費は変動部分と固定部分に分け、固定費や変動費を二重に足さないようにします。</p>
+
+<h2>3. 損益分岐と安全余裕率</h2>
+<p>損益分岐数量は固定費500,000円÷限界利益1,000円/個＝500個です。目標の800個との差300個が安全余裕数量。計画数量を分母とする安全余裕率は300÷800＝37.5％です。これは計画販売が300個減ると利益がゼロになる境目に達するという意味で、さらに300個減っても黒字という意味ではありません。</p><p>実際販売が700個なら営業利益は700×1,000−500,000＝200,000円。安全余裕数量は700−500＝200個、実際販売数量を分母にした安全余裕率は200÷700≒28.57％です。計画数量と実際数量のどちらを分母にしたかを明記し、期間をそろえて比較します。</p>
+
+<h2>4. 二点推定の限界と費目の選び方</h2>
+<p>高低点法は計算が簡単ですが、操業度の最小・最大の二点しか使いません。最高操業度月に臨時修繕費が入った、最低操業度月に工場停止があった、といった特殊事情があると推定がゆがみます。費用が段階的に増える場合や、生産量と費用が比例しない範囲へ外挿する場合にも注意が必要です。</p><p>費目別精査法は、費用の項目ごとに契約、請求書、使用量、稼働記録などを確認し、固定的な部分と活動量に応じる部分を判断する管理上の方法です。例えば賃料は契約額、電力は基本料金と使用量、保守費は契約保守と臨時修理に分けて調べます。費用の内容を調べ、操業度の単位をそろえ、散布図で傾向を確認することもできます。これは高低点法の数式を別の二点で計算する方法ではなく、根拠資料から費目を分類・見積もる作業です。公式出題区分表では、高低点法と費目別精査法はいずれも工業簿記2級の原価予測範囲です。</p><p>二点で求めた式や費目別の見積りが実際の支出を常に正しく予測するわけではありません。推定値には対象期間、操業度、根拠資料、除外した異常要因を添えて記録し、実績とずれた理由を次回の見積りへ反映します。</p>
+
+<h2>5. 出題範囲の確認を残す</h2>
+<p>ここで使った高低点法と費目別精査法は、公式出題区分表に示された工業簿記2級の原価予測方法です。高低点法は操業度の高点・低点から式を推定し、費目別精査法は根拠資料を使って各費目の固定的部分と変動的部分を調べます。</p><p>試験学習では受験年度に合う日本商工会議所の出題区分表を確認します。管理上は推定の前提を明記し、実績の記録が増えたら見積りを更新します。予測の数字を実際発生額として仕訳に転記するのではなく、予算・利益計画を検討する資料として利用しましょう。</p>
+
+<h2>ナビからの挑戦状！ 練習問題</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">ここまでの説明を、条件を変えた問題でも使えるか考えてみるね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">答えを表示する前に、単位、期間、前提条件を確認して式を書きましょう。</p></div></div>
+</div>
+<div class="quiz-question" id="q065-1"><h3>第1問：高低点法</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">操業度800個で費用460,000円、操業度300個で260,000円でした。単位当たり変動費、固定費、600個での推定費用を求めてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">変動費は（460,000−260,000）÷（800−300）＝400円/個。固定費は460,000−800×400＝140,000円。600個の費用は140,000＋600×400＝380,000円。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">低い点でも260,000−300×400＝140,000円。二点で固定費が一致し、推定式の検算になります。</p></div></div>
+</div></details></div>
+<div class="quiz-question" id="q065-2"><h3>第2問：目標利益</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">売価1,500円、単位変動費500円、固定費500,000円、目標営業利益450,000円です。必要販売数量と売上高を求めてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">限界利益は1,000円/個。必要量は（500,000＋450,000）÷1,000＝950個。売上高は950×1,500＝1,425,000円。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">950個の限界利益950,000円−固定費500,000円＝450,000円で照合できます。税引前営業利益です。</p></div></div>
+</div></details></div>
+<div class="quiz-question" id="q065-3"><h3>第3問：安全余裕</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">実際販売量700個、損益分岐量500個です。安全余裕数量と、実際販売量を分母とした安全余裕率を求めてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">安全余裕数量は200個、安全余裕率は200÷700≒28.57％です。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">実際の売上が損益分岐まで減る幅を割合で表します。需要が必ず28.57％落ちても大丈夫と断定する指標ではありません。</p></div></div>
+</div></details></div>
+<div class="quiz-question" id="q065-4"><h3>第4問：費目別精査法</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">月の電力費は基本料金20,000円と、使用電力量1,500kWh×40円/kWhで構成されています。費目別精査法で固定的部分、変動的部分、合計を分けてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><p><strong>答え：固定的部分20,000円、変動的部分60,000円、合計80,000円</strong></p><div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">基本料金20,000円は固定的。使用量に応じる1,500×40＝60,000円が変動部分で、合計80,000円だね。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">正解です。これは契約・請求内訳を確認する費目別精査法の例です。操業度の高点と低点から係数を求める高低点法とは計算根拠が異なります。</p></div></div></div></details></div>
+<h2>今日の振り返り</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">高低点法は費用の変動部分を推定して目標利益式に入れられる。費目別精査法も2級の予測範囲に含まれ、請求書などから費用の性質を分ける方法なんだね。異常な月や推定範囲を確認し、元データも見ないと。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">推定値・前提・公式範囲の確認状態を分けて記録しましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">目標利益の数量に工房の能力が足りるかも店長と相談するよ。</p></div></div>
+</div>
+<h3>次回予告</h3>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">これまでの材料費や標準差異、利益計画を一つの問題で使えるかな。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">次回は工房の原価管理を総合演習で振り返ります。</p></div></div>
+</div>
+<p><strong>次回・第066話「工房の原価管理を総復習！」</strong></p>
+<h2>参考資料</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">公式の出題区分表で、学ぶ級と年度に対応する項目を確かめてください。</p></div></div>
+</div>
+<ul class="source-list"><li><a href="https://www.kentei.ne.jp/wp/wp-content/uploads/2021/12/2022_kogen.pdf">日本商工会議所：簿記検定試験出題区分表（工業簿記、2022年度版）</a>（2026年度・2027年度共通、2026年12月20日確認）</li><li><a href="https://www.kentei.ne.jp/bookkeeping/35697-2">日本商工会議所：簿記検定試験 出題区分表</a>（2026年12月20日確認）</li></ul>
+<p>本記事は非公式の独自教材で、公式試験問題を転載したものではありません。</p></div>

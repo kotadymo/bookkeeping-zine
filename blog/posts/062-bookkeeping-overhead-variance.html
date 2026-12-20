@@ -1,0 +1,80 @@
+<!--
+記事番号: 062
+タイトル: 【簿記】作業時間が延びた原因を探せ！｜労務・間接費差異・予算分析
+ファイル名: 062-bookkeeping-overhead-variance.html
+パーマリンク: 062-bookkeeping-overhead-variance
+検索向け説明文: 作業時間と工房の費用が標準を上回ったとき、賃率・能率・予算・操業度の要因を分けて調べます。
+ラベル: 簿記, 日商簿記2級, 工業簿記, 標準原価計算
+ステータス: 完成稿・独立校閲済み
+学習範囲: 工業簿記：労務/間接費差異・固定/変動予算・売上原価加減法
+適用年度: 2026年度・2027年度共通
+ケース: BK-2I / 独立演習M62
+アイキャッチ案: 工房または魔法商店の帳簿を前に考える馬木まきと卓上AIナビ。未生成。
+-->
+<div class="bookkeeping-series-article">
+
+<p>作業時間と工房の費用が標準を上回ったとき、賃率・能率・予算・操業度の要因を分けて調べます。</p>
+<ul><li>労務費を賃率差異と時間差異に分ける。</li><li>変動製造間接費を支出差異と能率差異に分ける。</li><li>固定製造間接費の予算差異と操業度差異を区別する。</li></ul>
+<!-- アイキャッチ挿入位置 -->
+<h2>物語：長引いた灯り石の仕上げ</h2>
+<p>工房では灯り石95個を完成させました。標準作業時間は1個2時間、標準賃率は1時間1,000円です。実際は210時間を1時間1,050円で作業しました。製造間接費も標準と一致しません。</p><p>まきは、残業が多いのは作業者だけの問題なのかと迷います。設備停止や材料の遅れがあれば、作業時間だけでは説明できません。ナビは労務費と間接費を分け、標準時間が何を表しているかを確認することにしました。</p>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">時間の超過は20時間。1時間1,050円だから、超過賃金は21,000円かな。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">時間の増加と、賃率が標準より高かった影響の両方があります。賃率差異は実際時間で、時間差異は標準賃率で評価しましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">標準時間は95個×2時間の190時間。実際との差は20時間だね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">では、製造間接費にも同じ発想を使いますが、変動費と固定費では比較する基準を変えます。</p></div></div>
+</div>
+
+<h2>1. 労務費は賃率と時間に分ける</h2>
+<p>実際労務費は210時間×1,050円＝220,500円です。実際産出量95個に対する標準時間（SH）は95×2＝190時間。標準賃率（SR）は1,000円なので標準労務費は190,000円、合計差異は30,500円の不利です。</p><p>賃率差異は（実際賃率1,050円−標準賃率1,000円）×実際時間210時間＝10,500円の不利。時間差異は（実際時間210時間−標準時間190時間）×標準賃率1,000円＝20,000円の不利。合計10,500＋20,000＝30,500円で、実際労務費−標準労務費とも一致します。</p>
+<div class="table-scroll" role="region" aria-label="労務費差異（円）" tabindex="0"><table><caption>労務費差異（円）</caption><thead><tr><th scope="col">差異</th><th scope="col">式</th><th scope="col">金額</th></tr></thead><tbody><tr><th scope="row">賃率差異</th><td>(1,050−1,000)×210時間</td><td>10,500 不利</td></tr><tr><th scope="row">時間差異</th><td>(210−190)時間×1,000</td><td>20,000 不利</td></tr><tr><th scope="row">合計</th><td>220,500−190,000</td><td>30,500 不利</td></tr></tbody></table></div>
+<h2>2. 変動製造間接費を時間で追う</h2>
+<p>変動製造間接費の標準配賦率を1時間300円、実際発生額を70,000円とします。実際時間210時間に対する標準額は210×300＝63,000円。実際発生額との差7,000円は支出差異です。実際時間が標準190時間より20時間多い影響は（210−190）×300＝6,000円の能率差異です。</p><p>標準時間190時間に配賦される変動間接費は190×300＝57,000円です。実際70,000円との差は13,000円の不利で、7,000円＋6,000円と一致します。停止時間が増えると、時間比例で配賦する変動間接費にも影響が出ると考えられます。</p>
+<div class="table-scroll" role="region" aria-label="変動製造間接費（円）" tabindex="0"><table><caption>変動製造間接費（円）</caption><thead><tr><th scope="col">項目</th><th scope="col">計算</th><th scope="col">金額</th></tr></thead><tbody><tr><th scope="row">実際発生額</th><td>与件</td><td>70,000</td></tr><tr><th scope="row">支出差異</th><td>70,000−210×300</td><td>7,000 不利</td></tr><tr><th scope="row">能率差異</th><td>(210−190)×300</td><td>6,000 不利</td></tr><tr><th scope="row">合計</th><td>70,000−190×300</td><td>13,000 不利</td></tr></tbody></table></div>
+<h2>3. 固定費は予算差異と操業度差異に分ける</h2>
+<p>月間固定製造間接費予算は80,000円、基準操業度は200時間です。固定費配賦率は80,000÷200＝400円/時間。標準時間190時間に配賦する固定費は76,000円です。実際発生額84,000円なら、予算差異は84,000−80,000＝4,000円の不利。操業度差異は予算80,000−配賦額76,000＝4,000円の不利です。</p><p>合計差異は84,000−76,000＝8,000円の不利で、2つの差異の合計と一致します。操業度差異は実際産出量に対する標準時間と基準操業度から計算します。受注が少なく設備に空きがあった場合、固定費支出が増えなくても配賦額が下がり、差異として表れることがあります。</p>
+<div class="table-scroll" role="region" aria-label="固定製造間接費（円）" tabindex="0"><table><caption>固定製造間接費（円）</caption><thead><tr><th scope="col">項目</th><th scope="col">計算</th><th scope="col">金額</th></tr></thead><tbody><tr><th scope="row">固定費配賦率</th><td>80,000÷200時間</td><td>400円/時間</td></tr><tr><th scope="row">予算差異</th><td>84,000−80,000</td><td>4,000 不利</td></tr><tr><th scope="row">操業度差異</th><td>80,000−190×400</td><td>4,000 不利</td></tr><tr><th scope="row">合計</th><td>84,000−76,000</td><td>8,000 不利</td></tr></tbody></table></div>
+<h2>4. 責任を決めつけずに原因を調べる</h2>
+<p>時間差異が不利でも、作業者の手際だけが原因とは限りません。予定外の仕様変更、段取り替え、材料不良、設備停止、製造指図の遅れを記録と照合します。賃率差異も、夜間割増、技能者配置、外注の緊急手配など背景を調べます。</p><p>本例の間接費差異は変動費13,000円と固定費8,000円の合計21,000円の不利です。内訳の7,000＋6,000＋4,000＋4,000＝21,000円とも一致します。差異の原因を複数部署で共有し、標準自体が現在の作業条件に合っているかも確認します。</p>
+
+<h2>5. 予算管理と仕訳方式の条件</h2>
+<p>固定費は一定の期間・活動範囲では操業度にすぐ比例しないという仮定、変動費は選んだ配賦基準に比例するという仮定で分析します。実際には段階的に増える費用や、作業時間と連動しない費用もあります。配賦基準を選び、期間と単位をそろえましょう。</p>
+<p>固定予算は活動量が変わっても同じ金額を基準にします。変動予算（弾力性予算）は実際活動量に合わせて変動費部分を再計算し、固定費部分は関連範囲で一定として比べます。本例なら実際210時間の変動予算は210×300＝63,000円、固定費予算80,000円を加え143,000円。実際間接費は70,000＋84,000＝154,000円で、予算差異は11,000円不利（変動費支出7,000円＋固定費予算4,000円）です。実際産出量の標準時間190時間へ配賦した額は57,000＋76,000＝133,000円。この配賦不足まで含む総差異は154,000−133,000＝21,000円不利で、予算差異11,000円と、操業度に関係する能率6,000円・操業度4,000円の合計10,000円に分けられます。</p>
+<p>配賦した製造間接費と実際発生額との差を決算で処理する簡便な売上原価加減法もあります。例えば実際間接費104,000円、配賦額100,000円なら4,000円の配賦不足（不利）なので、問題でこの方法を指定し金額が重要でない設定なら、売上原価へ加算する仕訳例は（借）売上原価4,000円／（貸）製造間接費4,000円です。逆に実際97,000円、配賦100,000円なら3,000円の配賦超過（有利）を売上原価から減らします。金額が重要な場合の配賦先や具体的な決算処理は問題の指示・採用方針を優先します。</p>
+<p>標準原価計算の勘定記入には複数の方式があり、実際原価または標準原価のどちらで記録するかは問題文の指定に従います。差異分析表だけから仕訳方式を断定してはいけません。実務では支出差異を予算統制、能率差異を作業工程、操業度差異を能力利用の視点で読み、現場の記録と照合します。</p>
+
+<h2>ナビからの挑戦状！ 練習問題</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">ここまでの説明を、条件を変えた問題でも使えるか考えてみるね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">答えを表示する前に、単位、期間、前提条件を確認して式を書きましょう。</p></div></div>
+</div>
+<div class="quiz-question" id="q062-1"><h3>第1問：労務費の差異</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">製品80個、1個当たり標準作業時間12時間、標準賃率1,000円。実際時間1,000時間、実際賃率1,020円です。賃率差異・時間差異・合計を求めてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">標準時間は960時間。賃率差異は（1,020−1,000）円×1,000時間＝20,000円の不利。時間差異は（1,000−960）時間×1,000円＝40,000円の不利。合計60,000円。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">実際1,020,000円−標準960,000円＝60,000円で検算できます。</p></div></div>
+</div></details></div>
+<div class="quiz-question" id="q062-2"><h3>第2問：変動間接費</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">変動間接費の標準率180円/時間、標準時間960時間、実際時間1,000時間、実際発生額190,000円です。支出差異・能率差異・合計を求めてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">支出差異は190,000−1,000×180＝10,000円の不利。能率差異は（1,000−960）×180＝7,200円の不利。合計17,200円。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">標準配賦額960×180＝172,800円、実際との差も17,200円です。</p></div></div>
+</div></details></div>
+<div class="quiz-question" id="q062-3"><h3>第3問：固定間接費</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">固定費予算480,000円、基準操業度1,200時間、実際発生額505,000円、実際産出量に対する標準時間1,000時間です。予算差異・操業度差異・合計を求めてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">配賦率480,000÷1,200＝400円/時間、配賦額は400,000円。予算差異505,000−480,000＝25,000円不利。操業度差異480,000−400,000＝80,000円不利。合計105,000円。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">505,000−400,000＝105,000円で照合できます。操業度差異に実際時間を直接入れない点が要点です。</p></div></div>
+</div></details></div>
+<h2>今日の振り返り</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">労務費は賃率と時間、変動間接費は支出と能率、固定間接費は予算と操業度に分けて検算できた。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">それぞれの基準にどの数量・時間を使うかを確認すると、式を取り違えにくくなります。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">差異を責任追及に使う前に、設備停止や材料不良も調べるよ。</p></div></div>
+</div>
+<h3>次回予告</h3>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">売価と固定費を考えたら何個売れば黒字になるのかな。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">次回は限界利益を使い、損益分岐点と目標利益に必要な量を求めます。</p></div></div>
+</div>
+<p><strong>次回・第063話「売上がいくらなら黒字になる？」</strong></p>
+<h2>参考資料</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">公式の出題区分表で、学ぶ級と年度に対応する項目を確かめてください。</p></div></div>
+</div>
+<ul class="source-list"><li><a href="https://www.kentei.ne.jp/wp/wp-content/uploads/2021/12/2022_kogen.pdf">日本商工会議所：簿記検定試験出題区分表（工業簿記、2022年度版）</a>（2026年度・2027年度共通、2026年12月20日確認）</li><li><a href="https://www.kentei.ne.jp/bookkeeping/35697-2">日本商工会議所：簿記検定試験 出題区分表</a>（2026年12月20日確認）</li></ul>
+<p>本記事は非公式の独自教材で、公式試験問題を転載したものではありません。</p></div>

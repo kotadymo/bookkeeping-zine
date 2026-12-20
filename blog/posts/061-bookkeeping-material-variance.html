@@ -1,0 +1,77 @@
+<!--
+記事番号: 061
+タイトル: 【簿記】材料費が増えた原因は何？｜材料価格差異・数量差異
+ファイル名: 061-bookkeeping-material-variance.html
+パーマリンク: 061-bookkeeping-material-variance
+検索向け説明文: 材料費が標準より増えたとき、価格差異と数量差異に分けて原因を探ります。実際生産量に対する標準消費量、差異の式、合計検算を学びます。
+ラベル: 簿記, 日商簿記2級, 工業簿記, 標準原価計算
+ステータス: 完成稿・独立校閲済み
+学習範囲: 工業簿記：標準原価計算における材料価格差異・数量差異
+適用年度: 2026年度・2027年度共通
+ケース: BK-2I / 独立演習M61
+アイキャッチ案: 工房または魔法商店の帳簿を前に考える馬木まきと卓上AIナビ。未生成。
+-->
+<div class="bookkeeping-series-article">
+
+<p>材料費が標準より増えたとき、価格差異と数量差異に分けて原因を探ります。実際生産量に対する標準消費量、差異の式、合計検算を学びます。</p>
+<ul><li>標準数量を実際の完成量から計算する。</li><li>材料価格差異・数量差異を単位付きで計算する。</li><li>差異を有利・不利で表し、原因候補を説明する。</li></ul>
+<!-- アイキャッチ挿入位置 -->
+<h2>物語：粉末の価格と消費量</h2>
+<p>灯り石の工房では、標準原価カードに「灯り石1個につき粉末2kg、1kg当たり100円」とあります。今月は100個を完成させ、粉末を210kg、1kg当たり110円で消費しました。帳簿を見たまきは、材料費が予定より増えたことに気付きます。</p><p>店長は「仕入価格が上がったのか、作業で材料を使いすぎたのかを知りたい」と言います。ナビは、差額を一つの数字で終わらせず、価格と数量に分けて原因を調べるよう促しました。</p>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">実際原価は210kg×110円で23,100円。標準価格100円で200kgなら20,000円だから、差は3,100円の不利だね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">合計差異は分かりました。仕入先との単価交渉と、作業中のロス対策では担当部署も対応も違います。分解できますか。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">実際数量に対する価格差と、標準価格で評価した使いすぎを分けるんだ。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">その通りです。標準数量は実際に完成した100個に必要な量で、計画生産量ではありません。</p></div></div>
+</div>
+
+<h2>1. 標準量は実際の産出量に合わせる</h2>
+<p>標準原価は、効率的な条件で製品を作るならいくらかかるかを示す比較基準です。標準価格（SP）は100円/kg、製品1個当たり標準消費量は2kg。実際の完成品100個に必要な標準数量（SQ）は100個×2kg＝200kgです。計画していた生産数量を使うと、完成量の違いが材料効率の差に混ざってしまいます。</p><p>実際数量（AQ）は210kg、実際価格（AP）は110円/kgです。実際材料費は210×110＝23,100円、標準材料費は200×100＝20,000円。実際−標準で計算した合計差異は3,100円の不利です。標準原価は現場を罰する数字ではなく、効率的な作業条件と実績の距離を知るための基準です。</p>
+<div class="table-scroll" role="region" aria-label="材料費差異の分解（円）" tabindex="0"><table><caption>材料費差異の分解（円）</caption><thead><tr><th scope="col">項目</th><th scope="col">計算</th><th scope="col">差異</th></tr></thead><tbody><tr><th scope="row">価格差異</th><td>(AP110−SP100)×AQ210</td><td>2,100 不利</td></tr><tr><th scope="row">数量差異</th><td>(AQ210−SQ200)×SP100</td><td>1,000 不利</td></tr><tr><th scope="row">合計</th><td>23,100−20,000</td><td>3,100 不利</td></tr></tbody></table></div>
+<h2>2. 価格と数量の境目を決める</h2>
+<p>価格差異は実際に使った210kg全量を、標準価格100円で評価します。（実際価格110円−標準価格100円）×実際数量210kg＝2,100円の不利です。数量差異は単価を標準価格に固定して使った量だけを見ます。（実際数量210kg−標準数量200kg）×標準価格100円＝1,000円の不利です。</p><p>価格差異を標準数量で計算すると、実際の仕入単価が適用された量を見落とします。数量差異を実際価格で計算すると価格変動まで数量責任に含めます。2,100＋1,000＝3,100円は、23,100−20,000と一致します。差異分析では、二つの差異が合計と一致することを必ず確認しましょう。</p>
+<div class="bookkeeping-note"><strong>符号の約束：</strong>この回では、実際原価が標準原価を上回る差を「不利」とします。価格差異は実際数量、数量差異は標準価格を使います。</div>
+<h2>3. 差異から現場を読み取る</h2>
+<p>価格差異が不利でも、仕入先の値上げが唯一の原因とは限りません。急な発注、輸送費条件、購入ロット、品質等級、購買時点などを調べます。安価な材料へ切り替えて加工くずが増えた場合、価格差異は有利でも数量差異や労務差異が不利になるかもしれません。</p><p>数量差異が不利なら、投入記録、製造指図、仕損・減損、保管環境、材料仕様を確認します。正常な歩留まりを標準に含めるのか、異常なロスを別管理するのかは原価計算方針によります。材料購入担当と製造担当が異なるなら、差異を一方だけの責任と決めつけず、購買条件と実際の使われ方を両方追います。</p>
+
+<h2>4. 標準の見直しと試験の条件</h2>
+<p>標準価格や標準消費量は、過去の実績をそのまま写す数字ではありません。通常の作業条件、材料規格、購入条件、製品仕様をもとに設定します。技術や仕入条件が変わり、標準が現状に合わなくなったら改定します。改定した月は、旧標準との差と新標準との差を混同しないよう適用日を記録します。</p><p>試験問題では「標準価格」「実際価格」「標準消費量」「実際消費量」が与えられているかを確かめます。標準数量は実際の完成量から算定します。単位をkgと円/kgにそろえ、価格差異・数量差異を別々に計算した後、実際原価−標準原価と一致するか検算します。</p>
+
+<h2>5. 管理資料から改善へ</h2>
+<p>差異分析表は、原因を分類して対応を考える管理資料です。標準原価計算では材料の仕入や消費を実際原価で記録する方式と、標準原価で記録して差額を分ける方式があります。パーシャル・プランなど勘定記入方式によって仕訳が異なるため、問題文に指定があればそれに合わせ、分析表だけから仕訳方式を断定しません。</p><p>実務では差異に製品、数量、金額、発生日、仕入先や工程を結び付けます。原因を確かめて改善策を決め、次の月に同じ指標を再測定します。差異を見つけただけでは改善は完了しません。材料費の超過を部門横断で見て、価格と歩留まりの両方を確認することが大切です。</p>
+
+<h2>ナビからの挑戦状！ 練習問題</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">ここまでの説明を、条件を変えた問題でも使えるか考えてみるね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">答えを表示する前に、単位、期間、前提条件を確認して式を書きましょう。</p></div></div>
+</div>
+<div class="quiz-question" id="q061-1"><h3>第1問：材料費差異の計算</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">完成品120個。製品1個当たり標準材料1.5kg、標準価格80円/kg。実際は190kgを86円/kgで消費しました。標準数量、価格差異、数量差異、合計差異を計算してください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">標準数量は120個×1.5kg＝180kg。価格差異は（86−80）円/kg×190kg＝1,140円の不利。数量差異は（190−180）kg×80円/kg＝800円の不利。合計は1,940円。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">検算すると、実際原価190kg×86円＝16,340円、標準原価180kg×80円＝14,400円。その差も1,940円です。</p></div></div>
+</div></details></div>
+<div class="quiz-question" id="q061-2"><h3>第2問：価格差異だけを求める</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">標準価格100円/kg、実際価格90円/kg、実際消費量100kgです。価格差異の金額と有利・不利を答えてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">（90−100）円/kg×100kg＝−1,000円。標準より1,000円少なく調達した有利差異だね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">正解です。価格差異は実際数量100kgで計算します。数量差異を求める標準数量は与えられていないため、この問題では求めません。</p></div></div>
+</div></details></div>
+<div class="quiz-question" id="q061-3"><h3>第3問：数量を抑えられた場合</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">標準価格250円/kgで評価します。実際数量が標準数量より12kg少なかった場合、数量差異はいくらで、どう表しますか。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">実際数量−標準数量は−12kg。（−12kg）×250円/kg＝−3,000円で、材料費を抑えた3,000円の有利差異。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">そのとおりです。品質不良や手直し時間が増えていないかも関連費用を確認しましょう。一つの差異が有利でも、全体の改善と限りません。</p></div></div>
+</div></details></div>
+<h2>今日の振り返り</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">価格差異には実際数量、数量差異には標準価格を使う。標準数量は完成数から計算するから、実際の作り方と基準を比べられるね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">差異を分けたうえで、合計が実際材料費と標準材料費の差に一致することも確認しましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">計算が合っても原因を調べないと対策にはならないんだ。</p></div></div>
+</div>
+<h3>次回予告</h3>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">材料以外の作業時間や工房の光熱費にも、標準との差があるのかな。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">次回は労務費と製造間接費の差異を、賃率・能率・予算・操業度に分けます。</p></div></div>
+</div>
+<p><strong>次回・第062話「作業時間が延びた原因を探せ！」</strong></p>
+<h2>参考資料</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">公式の出題区分表で、学ぶ級と年度に対応する項目を確かめてください。</p></div></div>
+</div>
+<ul class="source-list"><li><a href="https://www.kentei.ne.jp/wp/wp-content/uploads/2021/12/2022_kogen.pdf">日本商工会議所：簿記検定試験出題区分表（工業簿記、2022年度版）</a>（2026年度・2027年度共通、2026年12月20日確認）</li><li><a href="https://www.kentei.ne.jp/bookkeeping/35697-2">日本商工会議所：簿記検定試験 出題区分表</a>（2026年12月20日確認）</li></ul>
+<p>本記事は非公式の独自教材で、公式試験問題を転載したものではありません。</p></div>

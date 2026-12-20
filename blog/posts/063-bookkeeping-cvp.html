@@ -1,0 +1,80 @@
+<!--
+記事番号: 063
+タイトル: 【簿記】売上がいくらなら黒字になる？｜CVPと損益分岐点
+ファイル名: 063-bookkeeping-cvp.html
+パーマリンク: 063-bookkeeping-cvp
+検索向け説明文: 売上高・変動費・固定費の関係を使い、損益分岐点や目標利益に必要な販売数量を計算します。
+ラベル: 簿記, 日商簿記2級, 工業簿記, CVP分析
+ステータス: 完成稿・独立校閲済み
+学習範囲: 工業簿記：損益分岐図表と基本計算（正式な感度分析・多品種CVPは1級のため除外）
+適用年度: 2026年度・2027年度共通
+ケース: BK-2I / 独立演習M63
+アイキャッチ案: 工房または魔法商店の帳簿を前に考える馬木まきと卓上AIナビ。未生成。
+-->
+<div class="bookkeeping-series-article">
+
+<p>売上高・変動費・固定費の関係を使い、損益分岐点や目標利益に必要な販売数量を計算します。</p>
+<ul><li>限界利益と限界利益率の意味を説明する。</li><li>損益分岐点数量と目標利益数量を計算する。</li><li>前提の変化が結果に与える影響を読む。</li></ul>
+<!-- アイキャッチ挿入位置 -->
+<h2>物語：黒字になるまで何個作る？</h2>
+<p>灯り石の工房は、製品を1個1,200円で販売しています。材料や配送など数量に応じる費用は1個720円、月の固定費は240,000円。売上が増えても赤字が続くのではないかと、まきは不安になりました。</p><p>店長は「最低何個売れば損をしないのか」と尋ねます。ナビは売上高を固定費と直接比べず、売上から変動費を引いた残りが固定費をどれだけ負担するかを見ようと言いました。</p>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">売価1,200円から変動費720円を引くと480円。これが固定費の支払いに回る分だね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">はい。固定費を回収した後に残れば営業利益です。売価と変動費が一定であるなど、計算の前提も確認しましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">売る量が増えれば限界利益も増えるけれど、固定費は同じ範囲で一定として計算するんだ。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">その仮定が崩れると損益分岐点も変わります。式と一緒に条件を記録してください。</p></div></div>
+</div>
+
+<h2>1. 限界利益が固定費を回収する</h2>
+<p>単位当たり限界利益は、売価1,200円−単位当たり変動費720円＝480円です。限界利益は売上高から変動費を引いた金額で、固定費の回収と利益に使われます。限界利益率は480÷1,200＝40%。単純化したモデルでは、売上が1円増えるごとに40銭が固定費回収・利益へ回ります。</p><p>損益分岐点では営業利益がゼロです。固定費240,000円÷限界利益480円/個＝500個。売上高なら240,000円÷40％＝600,000円です。500個売ると売上600,000円−変動費360,000円＝限界利益240,000円となり、固定費と一致します。整数個の販売数量が求められたときは、端数が出れば不足しないよう切り上げます。</p>
+<div class="table-scroll" role="region" aria-label="基本のCVP計算（円）" tabindex="0"><table><caption>基本のCVP計算（円）</caption><thead><tr><th scope="col">項目</th><th scope="col">計算</th><th scope="col">結果</th></tr></thead><tbody><tr><th scope="row">限界利益/個</th><td>1,200−720</td><td>480円</td></tr><tr><th scope="row">限界利益率</th><td>480÷1,200</td><td>40%</td></tr><tr><th scope="row">損益分岐点数量</th><td>240,000÷480</td><td>500個</td></tr><tr><th scope="row">損益分岐点売上高</th><td>240,000÷0.4</td><td>600,000円</td></tr></tbody></table></div>
+<h2>2. 目標利益と損益分岐図表</h2>
+<p>税引前の営業利益を96,000円にしたい場合、固定費240,000円に目標利益96,000円を加え、限界利益480円で割ります。（240,000＋96,000）÷480＝700個。700個なら限界利益336,000円、固定費を引いて96,000円の利益です。目標売上高は700×1,200＝840,000円です。</p><p>損益分岐図表では横軸に販売数量、縦軸に売上高・費用を置きます。売上線は数量ゼロでゼロから始まり、総費用線は固定費240,000円の切片から変動費分だけ増えます。両線の交点が500個です。図は傾向を見せる補助であり、交点の数値は式で検算します。</p>
+
+<h2>3. 安全余裕率と価格条件の比較</h2>
+<p>計画販売を650個とすると売上高は780,000円、限界利益は650×480＝312,000円、営業利益は72,000円です。損益分岐点より150個多いので安全余裕数量は150個。計画販売を分母にした安全余裕率は150÷650≒23.1％です。計画数量から約23.1％減ると損益分岐点へ達するという見方です。</p><p>売価が1,200円から1,100円へ下がり、変動費720円が変わらなければ限界利益は380円です。損益分岐点は240,000÷380＝631.58個、販売量が整数なら最低632個。値引きは売上単価だけを変えるのではなく、必要販売量にも影響します。これは価格だけを変えた基本比較です。複数要因を体系的に変化させる正式なCVP感度分析や多品種CVPは1級の範囲で、この2級回では扱いません。</p>
+
+<h2>4. CVP分析の前提と限界</h2>
+<p>公式区分表で2級に置かれているのは損益分岐図表と基本計算です。正式な感度分析や多品種CVPは1級の範囲なので、本回では対象にしません。基本計算では対象範囲で売価と単位変動費が一定、固定費も一定、販売数量と生産数量が一致し、製品構成が変わらないと仮定します。固定費が永遠に変わらないという意味ではありません。店舗を増やすと段階的に増える費用もあり、活動量が大きく変われば費用構造を見直します。</p><p>複数製品の場合は構成が変わるだけで平均限界利益率が変わります。単一商品の比率を会社全体へそのまま当てはめるのは危険です。税金、資金繰り、設備能力、在庫の変化も簡易計算には含めていません。試験問題では指定された前提を使い、実務では需要・能力・品質など定性的な条件も確認します。</p>
+
+<h2>5. 数字を行動につなげる</h2>
+<p>CVPは「黒字になる最低売上」を出して終わる道具ではありません。目標700個を立てるなら、材料調達、作業時間、納期、在庫、販売促進費を確保できるかも調べます。価格変更を検討するときは、新しい限界利益と損益分岐点だけでなく、値下げによって需要がどう変わるかを確かめます。</p><p>売上と利益が同じ割合で動くように見えても、固定費の回収に使えるのは売上から変動費を差し引いた限界利益です。単位当たり限界利益、固定費、対象期間、必要販売量を一緒に説明できれば、計算を現場の判断へ結び付けやすくなります。</p>
+
+<h2>補足：数字の変化を説明する</h2>
+<p>損益分岐点分析を予算会議で使うなら、売価・数量・変動費率・固定費を別々に表へ置き、どの要因を変えたのか記録します。例えば販売価格を下げる提案では、限界利益が480円から380円へ100円減るので、同じ固定費を回収するために必要な販売量は500個から632個へ増えます。追加販売できる見込みや供給能力を確認しなければ、値下げで利益が増えるとは判断できません。</p>
+<p>単価や数量に端数がある場合、計算途中で丸めると結果がずれることがあります。まず正確な数値で式を計算し、最後に必要な販売個数だけ切り上げます。損益分岐点は安全を保証する数量ではなく、置いた前提が成立する場合の境目です。固定費が段階的に増える設備投資や、製品の組合せが変わる案件では、範囲を分けて分析し直してください。</p>
+<h2>ナビからの挑戦状！ 練習問題</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">ここまでの説明を、条件を変えた問題でも使えるか考えてみるね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">答えを表示する前に、単位、期間、前提条件を確認して式を書きましょう。</p></div></div>
+</div>
+<div class="quiz-question" id="q063-1"><h3>第1問：損益分岐点と目標利益</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">売価1,500円/個、変動費900円/個、固定費300,000円です。損益分岐点数量と営業利益60,000円に必要な数量を求めてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">限界利益600円/個。損益分岐点は300,000÷600＝500個。目標利益の場合は（300,000＋60,000）÷600＝600個。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">600個なら限界利益360,000円−固定費300,000円＝60,000円です。売価・変動費一定、税引前です。</p></div></div>
+</div></details></div>
+<div class="quiz-question" id="q063-2"><h3>第2問：価格が下がったら</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">固定費240,000円、変動費720円/個は一定です。売価が1,200円から1,100円へ下がった場合の限界利益/個と損益分岐点数量を求めてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">限界利益は380円。240,000÷380＝631.58個なので、最低632個必要。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">理論上の交点は約631.58個ですが、販売個数が整数なら不足しないよう切り上げます。</p></div></div>
+</div></details></div>
+<div class="quiz-question" id="q063-3"><h3>第3問：安全余裕率</h3><div class="dialogue"><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">実際販売700個、損益分岐点500個です。安全余裕数量と安全余裕率を求めてください。</p></div></div></div><details class="quiz-answer"><summary>解答・解説を見る</summary><div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">安全余裕数量は700−500＝200個。安全余裕率は200÷700≒28.57％。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">分母は実際販売数量700個です。計画数量を分母にした場合は、その前提を別に表示します。</p></div></div>
+</div></details></div>
+<h2>今日の振り返り</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">500個で損益がゼロになるのは、500個分の限界利益240,000円が固定費と同額だからなんだね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">目標利益があれば固定費に上乗せして限界利益で割ります。価格や費用の前提が変わると結果も変わります。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">計算結果だけではなく、設備能力や売れ方も確かめるよ。</p></div></div>
+</div>
+<h3>次回予告</h3>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">作った個数と売れた個数が違うと、利益も変わるのかな。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">次回は直接原価計算と全部原価計算で、固定製造費をどこへ配分するかを比べます。</p></div></div>
+</div>
+<p><strong>次回・第064話「魔法用品が1個増えたら利益は？」</strong></p>
+<h2>参考資料</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ナ</span><div class="dialogue-bubble"><span class="dialogue-speaker">ナビ</span><p class="dialogue-message">公式の出題区分表で、学ぶ級と年度に対応する項目を確かめてください。</p></div></div>
+</div>
+<ul class="source-list"><li><a href="https://www.kentei.ne.jp/wp/wp-content/uploads/2021/12/2022_kogen.pdf">日本商工会議所「工業簿記・原価計算 出題区分表」2022年度版</a>（2026年度・2027年度共通、2026年12月20日確認）</li><li><a href="https://www.kentei.ne.jp/bookkeeping/35697-2">日本商工会議所：簿記検定試験 出題区分表</a>（2026年12月20日確認）</li></ul>
+<p>本記事は非公式の独自教材で、公式試験問題を転載したものではありません。</p></div>
