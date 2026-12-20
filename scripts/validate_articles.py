@@ -41,6 +41,16 @@ for p in files:
     chars=len(re.sub(r"\s","", "".join(parser.visible)))
     assert 3000<=chars<=6000
     assert parser.details==parser.summaries==3
+    for n, letter in enumerate(('B', 'C', 'B'), 1):
+        quiz = src.split(f'id="q001-{n}"', 1)[1].split('</details>', 1)[0]
+        question, answer = quiz.split('<details class="quiz-answer">', 1)
+        assert 'dialogue-line--ai' in question and 'quiz-options' in question
+        assert '正解：' not in question
+        assert f'正解：{letter}' in answer
+        assert 'dialogue-line--maki' in answer and 'dialogue-line--ai' in answer
+    for section in ('<h2>今日の振り返り</h2>', '<h3>次回予告</h3>', '<h2>参考資料</h2>'):
+        block = src.split(section, 1)[1].split('<h2>', 1)[0]
+        assert 'dialogue-line--ai' in block
     assert re.search(r"<!-- アイキャッチ挿入位置 -->\s*<h2>",src)
     for field in ("記事番号: 001","タイトル: 【簿記】","ファイル名: "+p.name,"パーマリンク: "+p.stem,"ラベル:","適用年度:"):
         assert field in src
