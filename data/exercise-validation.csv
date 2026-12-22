@@ -1,0 +1,216 @@
+question_id,independently_derived_result,comparison_result,accounting_or_range_caveat,reviewer
+Q001-1,"Liabilities +¥50,000; profit unchanged.",match,,reviewer-001-035
+Q001-2,"¥21,000 sales − ¥12,000 cost of goods sold − ¥2,000 utilities = ¥7,000 profit.",match,,reviewer-001-035
+Q001-3,"Remaining accounts receivable ¥4,000; new revenue on collection ¥0.",match,,reviewer-001-035
+q002-1,"Assets and liabilities each increase ¥50,000; no profit.",match,,reviewer-001-035
+q002-2,"¥21,000 − ¥12,000 − ¥2,000 = ¥7,000.",match,,reviewer-001-035
+q002-3,"Net assets = ¥157,000 − ¥50,000 = ¥107,000.",match,,reviewer-001-035
+q003-1,Borrowing increases liabilities on the credit side: B.,match,,reviewer-001-035
+q003-2,"Dr utilities expense ¥2,000 / Cr cash ¥2,000.",match,,reviewer-001-035
+q003-3,"Dr accounts payable ¥30,000 / Cr ordinary deposit ¥30,000.",match,,reviewer-001-035
+q004-1,"Dr cash ¥100,000 / Cr capital stock ¥100,000.",match,,reviewer-001-035
+q004-2,"Dr equipment ¥10,000 / Cr cash ¥2,000 and accounts payable ¥8,000.",match,"The article uses 未払金, appropriate for equipment rather than trade purchases.",reviewer-001-035
+q004-3,"B: investigate the ¥1,000 difference; separate actual sales/receipt facts from cash shortage.",match,,reviewer-001-035
+q005-1,"Total deposits unchanged; ¥30,000 is transferred between deposit accounts (C).",match,,reviewer-001-035
+q005-2,"Overdraft is ¥30,000 − ¥20,000 = ¥10,000.",match,,reviewer-001-035
+q005-3,"Interest is ¥100,000 × 3% × 1 = ¥3,000.",match,,reviewer-001-035
+q006-1,"Dr accounts receivable ¥7,000 / Cr sales ¥7,000.",match,,reviewer-001-035
+q006-2,"Accounts receivable remaining ¥4,000; new sales ¥0.",match,,reviewer-001-035
+q006-3,"Dr electronically recorded receivable ¥7,000 / Cr accounts receivable ¥7,000; no new sales.",match,,reviewer-001-035
+q007-1,"COGS = opening inventory ¥0 + purchases ¥30,000 − closing inventory ¥8,000 = ¥22,000.",match,,reviewer-001-035
+q007-2,"Purchase cost including buyer-borne freight = ¥20,000 + ¥1,000 = ¥21,000.",match,,reviewer-001-035
+q007-3,"Dr COGS ¥6,000 / Cr merchandise ¥6,000 under the stated perpetual cost-transfer method.",match,,reviewer-001-035
+q008-1,"April rent expense ¥10,000; prepaid rent ¥20,000.",match,,reviewer-001-035
+q008-2,"April revenue ¥8,000; accounts receivable ¥8,000.",match,,reviewer-001-035
+q008-3,"Dr utilities expense ¥3,000 / Cr accrued expenses ¥3,000.",match,,reviewer-001-035
+q009-1,"Journal (仕訳帳), option A.",match,,reviewer-001-035
+q009-2,"Accounts receivable balance ¥7,000 − ¥3,000 = ¥4,000.",match,,reviewer-001-035
+q009-3,"Cash ledger balance ¥100,000 + ¥14,000 − ¥3,000 = ¥111,000.",match,,reviewer-001-035
+q010-1,"Debit total = ¥145,000 + ¥4,000 + ¥20,000 + ¥2,000 = ¥171,000.",match,,reviewer-001-035
+q010-2,"If the whole sales entry is omitted, both debit and credit are omitted, so totals can still agree (A).",match,,reviewer-001-035
+q010-3,"Trace totals, postings, journal entries, and source documents to identify the cause.",match,,reviewer-001-035
+q011-1,"Use other receivables (未収入金) ¥5,000 for non-trade equipment sale proceeds.",match,,reviewer-001-035
+q011-2,"Net pay ¥184,000; salary expense ¥200,000; withheld payable ¥16,000.",match,,reviewer-001-035
+q011-3,"Debit the gift-certificate liability (商品券) ¥3,000 when redeemed.",match,,reviewer-001-035
+q012-1,"Dr advance payment ¥30,000 / Cr ordinary deposit ¥30,000.",match,,reviewer-001-035
+q012-2,"Cash refund = ¥20,000 − ¥7,000 − ¥8,000 = ¥5,000.",match,,reviewer-001-035
+q012-3,"Dr supplies on hand (貯蔵品) ¥4,000 / Cr communications expense ¥4,000.",match,,reviewer-001-035
+q013-1,"Acquisition cost = ¥100,000 + ¥6,000 + ¥4,000 = ¥110,000.",match,,reviewer-001-035
+q013-2,"Annual depreciation ¥22,000 × 6/12 = ¥11,000.",match,The six-month convention is explicit in the prompt.,reviewer-001-035
+q013-3,"Book value ¥40,000; proceeds ¥35,000; disposal loss ¥5,000.",match,2027年度3級 label is explicit.,reviewer-001-035
+q014-1,"FIFO COGS ¥1,240; ending inventory ¥960.",match,10 units at ¥100 + 2 at ¥120 sold; 8 units remain at ¥120.,reviewer-001-035
+q014-2,"Weighted average ¥110 per unit; 12-unit COGS ¥1,320.",match,,reviewer-001-035
+q014-3,"Under periodic three-account method, record sales at sale date and derive COGS at closing from inventory count and chosen cost-flow method.",match,Keeps the periodic three-account method separate from perpetual cost transfer.,reviewer-001-035
+q015-1,"Prepaid insurance carried forward = 9 months × ¥1,000 = ¥9,000.",match,,reviewer-001-035
+q015-2,"Required allowance ¥1,000 less existing credit balance ¥600 = ¥400 additional provision.",match,,reviewer-001-035
+q015-3,"Bad-debt loss = ¥8,000 − allowance ¥5,000 = ¥3,000.",match,,reviewer-001-035
+q016-1,"Initial shortage ¥1,200: Dr cash over/short / Cr cash. After ¥800 receipt, unexplained shortage ¥400.",match,,reviewer-001-035
+q016-2,"Fee ¥300; ordinary deposit receipt ¥9,700.",match,,reviewer-001-035
+q016-3,"Dr electronically recorded payable ¥8,000 / Cr checking account ¥8,000.",match,,reviewer-001-035
+q016-4,"Dr accounts payable ¥7,000 / Cr checking account ¥7,000.",match,Explicitly limited to 2026年度3級; paper checks leave the 2027 scope.,reviewer-001-035
+q016-5,"On receipt: Dr notes receivable / Cr accounts receivable ¥30,000; at maturity: Dr checking account / Cr notes receivable ¥30,000.",match,Prompt explicitly says 2026年度3級.,reviewer-001-035
+q016-6,"Dr checking account ¥98,500 and loss on notes sold ¥1,500 / Cr notes receivable ¥100,000.",match,Prompt heading and response explicitly limit this paper-note discount example to 2026年度2級.,reviewer-001-035
+q017-1,"Reverse the error, then post correct entry: Dr ordinary deposit ¥6,000 and supplies expense ¥6,000 / Cr communications expense ¥6,000 and cash ¥6,000.",match,,reviewer-001-035
+q017-2,"Consumption tax payable = ¥2,000 − ¥1,000 = ¥1,000.",match,Simple case states tax-credit assumptions.,reviewer-001-035
+q017-3,"Dr corporate tax expense ¥8,000 / Cr corporate tax payable ¥8,000.",match,,reviewer-001-035
+q018-1,"Sales = 4 × ¥3,500 + 2 × ¥3,500 = ¥21,000.",match,Later collection of accounts receivable is excluded from sales.,reviewer-001-035
+q018-2,"COGS ¥20,000 − ¥8,000 closing inventory = ¥12,000; gross profit ¥9,000.",match,,reviewer-001-035
+q018-3,"Profit = ¥9,000 − ¥2,000 = ¥7,000.",match,"BK-3 is explicitly a simplified pre-tax, pre-interest monthly example.",reviewer-001-035
+q019-1,"Assets ¥157,000 − liabilities ¥50,000 − capital stock ¥100,000 = retained earnings ¥7,000.",match,,reviewer-001-035
+q019-2,"Profit ¥7,000; Dr income summary ¥7,000 / Cr retained earnings ¥7,000.",match,,reviewer-001-035
+q019-3,"Reserve transfer ¥1,000 = the lesser of ¥10,000 dividend/10 and the ¥6,000 shortfall to 1/4 of capital.",match,,reviewer-001-035
+q020-1,"(1) Dr cash ¥50,000 / Cr borrowing ¥50,000; (2) Dr accounts receivable ¥7,000 / Cr sales ¥7,000; (3) Dr cash ¥3,000 / Cr accounts receivable ¥3,000.",match,,reviewer-001-035
+q020-2,"Ending cash ¥145,000; remaining accounts receivable ¥4,000.",match,,reviewer-001-035
+q020-3,"COGS ¥12,000; ending merchandise asset ¥8,000.",match,,reviewer-001-035
+q020-4,"Profit ¥7,000; assets ¥157,000 = liabilities ¥50,000 + net assets ¥107,000 (capital ¥100,000 + profit ¥7,000).",match,,reviewer-001-035
+q021-1,"Dr cash ¥160,000 / Cr capital stock ¥120,000 and capital reserve ¥40,000.",match,Current article adds merger coverage in q021-3; this standalone capitalization item remains correct.,reviewer-001-035
+q021-2,"Dr ordinary deposit ¥200,000 / Cr capital stock ¥200,000; profit increase ¥0.",match,Current article adds merger coverage in q021-3; this standalone capital-versus-profit item remains correct.,reviewer-001-035
+q021-3,"Inherited assets ¥190,000 less liabilities ¥80,000 = net assets ¥110,000; consideration ¥135,000 gives goodwill ¥25,000. Entry totals Dr 215,000 = Cr 215,000.",match,"Recomputed against revised merger prompt: net identifiable assets ¥110,000; goodwill ¥25,000; both sides ¥215,000.",reviewer-001-035
+q022-1,"Required reserve = min(¥50,000 shortfall, ¥10,000 dividend/10) = ¥10,000.",match,,reviewer-001-035
+q022-2,"Required reserve = min(¥1,000 shortfall, ¥10,000 dividend/10) = ¥1,000.",match,,reviewer-001-035
+q022-3,No expense on payment; settle previously recorded dividend payable against cash.,match,,reviewer-001-035
+q023-1,"Acquisition cost = ¥180,000 + ¥8,000 + ¥12,000 = ¥200,000.",match,,reviewer-001-035
+q023-2,"Interest component ¥30,000; straight-line annual amount ¥10,000 over three years.",match,Stated straight-line allocation assumption.,reviewer-001-035
+q023-3,"Direct reduction leaves equipment carrying value ¥100,000 − ¥20,000 = ¥80,000.",match,,reviewer-001-035
+q024-1,"Straight-line annual depreciation = (¥240,000 − ¥0) / 4 = ¥60,000.",match,,reviewer-001-035
+q024-2,"Book value ¥120,000; proceeds ¥140,000; disposal gain ¥20,000.",match,,reviewer-001-035
+q024-3,"Disposal loss = ¥90,000 − ¥75,000 = ¥15,000.",match,,reviewer-001-035
+q025-1,"Dr construction in progress ¥150,000 / Cr cash ¥150,000.",match,,reviewer-001-035
+q025-2,"Dr building ¥450,000 / Cr construction in progress ¥450,000.",match,,reviewer-001-035
+q025-3,"No immediate expense; capitalize ¥90,000 as equipment under the specified capital-improvement condition.",match,,reviewer-001-035
+q026-1,"Required allowance ¥6,000 less existing credit ¥4,000 = ¥2,000 provision.",match,,reviewer-001-035
+q026-2,"Dr allowance for doubtful accounts ¥30,000 / Cr accounts receivable ¥30,000; no new loss within allowance.",match,,reviewer-001-035
+q026-3,"Transfer proceeds ¥78,400 and loss ¥1,600; later debtor collection Dr bank ¥80,000 / Cr funds held for factor ¥80,000; remittance reverses that liability. No second receivable or loss.",match,"Recomputed against revised 2-party factoring prompt: recognize transfer loss at assignment; later receipt and remittance clear funds held for factor; 2027 Grade 2, registered transfer assumption.",reviewer-001-035
+q027-1,"Weighted-average cost = (8×¥900 + 12×¥1,100) / 20 = ¥1,020 per unit.",match,,reviewer-001-035
+q027-2,"Normal shrinkage amount = (15 − 13) × ¥1,200 = ¥2,400.",match,,reviewer-001-035
+q027-3,"Inventory valuation loss = 5 × (¥1,500 − ¥1,300) = ¥1,000.",match,Separate from physical shrinkage.,reviewer-001-035
+q028-1,"Dr cash ¥25,000 / Cr contract liability ¥25,000.",match,,reviewer-001-035
+q028-2,"Recognize ¥100,000 for delivered wand only; installation revenue ¥0 until its separate obligation is met.",match,,reviewer-001-035
+q028-3,Recognize at customer acceptance date under the stated substantive function-test condition.,match,,reviewer-001-035
+q029-1,"Dr merchandise ¥1,800 / Cr COGS ¥1,800 to reverse returned item cost.",match,"Assumes stated perpetual cost-transfer method; sales refund ¥3,000 is separate.",reviewer-001-035
+q029-2,"Purchase discount ¥1,000; Dr accounts payable ¥50,000 / Cr cash ¥49,000 and purchase discounts ¥1,000.",match,,reviewer-001-035
+q029-3,"At gift-certificate issue: Dr cash ¥10,000 / Cr gift-certificate liability ¥10,000; sales ¥0 before performance.",match,,reviewer-001-035
+q030-1,"Straight-line accretion = (¥200,000 − ¥188,000) / 4 = ¥3,000 per year; year-end carrying value ¥191,000.",match,"Recomputed against revised values: ¥12,000 difference / 4 years = ¥3,000; carrying value rises to ¥191,000.",reviewer-001-035
+q030-2,"Other-securities valuation surplus ¥6,000; Cr valuation difference in net assets under full net-asset method.",match,No tax effect per prompt.,reviewer-001-035
+q030-3,"Sale gain ¥56,000 − ¥50,000 = ¥6,000.",match,,reviewer-001-035
+q031-1,"Initial payable and purchase: USD 1,000 × ¥148 = ¥148,000.",match,,reviewer-001-035
+q031-2,"Closing payable ¥151,000; exchange loss ¥3,000.",match,,reviewer-001-035
+q031-3,"Settlement at ¥149,000 against ¥151,000 carrying amount gives exchange gain ¥2,000.",match,,reviewer-001-035
+q032-1,"Interest allocation = (3 × ¥86,000 − ¥240,000) / 3 = ¥6,000; principal repayment ¥80,000.",match,"Recomputed against revised lease data: total interest ¥18,000/3 = ¥6,000; principal portion ¥80,000.",reviewer-001-035
+q032-2,"Right-of-use asset depreciation = ¥150,000 / 3 = ¥50,000 per year.",match,"Current prompt remains consistent: ROU asset ¥150,000 / 3 years = ¥50,000.",reviewer-001-035
+q032-3,"For qualifying contracts in 2027 range, recognize right-of-use asset and lease liability; short/low-value exceptions depend on conditions.",match,,reviewer-001-035
+q033-1,"Research and development expense ¥50,000 / cash ¥50,000.",match,No saleable inventory remains under prompt.,reviewer-001-035
+q033-2,"Software amortization = ¥130,000 / 5 = ¥26,000 per year.",match,One full year is specified.,reviewer-001-035
+q033-3,"Goodwill ¥88,000 − ¥80,000 = ¥8,000; annual amortization over four years ¥2,000.",match,,reviewer-001-035
+q034-1,"Head office: Dr branch ¥20,000 / Cr cash ¥20,000.",match,,reviewer-001-035
+q034-2,"Branch profit = ¥75,000 − ¥28,000 = ¥47,000.",match,,reviewer-001-035
+q034-3,"Do not present internal head-office/branch accounts in company-wide B/S; eliminate equal ¥40,000 balances.",match,,reviewer-001-035
+q035-1,"Adjusted bank and book balances both ¥162,000; record only unposted bank fee ¥2,000.",match,Explicitly limited to 2026年度; outstanding check is a paper-check item.,reviewer-001-035
+q035-2,"Dr other receivable ¥60,000 and miscellaneous loss ¥20,000 / Cr suspense account ¥80,000.",match,,reviewer-001-035
+q035-3,"Dr checking account ¥12,000 / Cr bank overdraft ¥12,000.",match,,reviewer-001-035
+q036-1,"売上100,000円、仮受消費税10,000円",match,10%課税売上・税抜方式の条件。,reviewer-036-070
+q036-2,"納付額13,000円（42,000−29,000）",match,仮払税額は控除要件を満たすという設問条件。,reviewer-036-070
+q036-3,"法人税等36,000／仮払法人税等21,000・未払法人税等15,000",match,確定年税額を費用計上し、中間納付を充当。,reviewer-036-070
+q037-1,"繰延税金資産24,000円",match,将来控除可能で回収可能性条件を満たす前提。,reviewer-036-070
+q037-2,"繰延税金負債15,000円",match,差異が将来課税所得へ加算される条件。,reviewer-036-070
+q037-3,繰延税金資産は計上しない,match,将来解消しない永久差異。,reviewer-036-070
+q038-1,子会社として連結範囲に含める,match,80%保有かつ設問で支配あり。,reviewer-036-070
+q038-2,同じではない,match,支店は同一法人、子会社は別法人。,reviewer-036-070
+q038-3,内部売上を連結消去し、売上高に残さない,match,グループ内販売の設問。,reviewer-036-070
+q039-1,"のれん8,000円（88,000−100,000×80%）",match,取得日簿価＝時価の単純ケース。,reviewer-036-070
+q039-2,"非支配株主持分20,000円（100,000×20%）",match,外部持分比率20%。,reviewer-036-070
+q039-3,"借方108,000円、貸方108,000円",match,提示された連結修正仕訳の貸借合計。,reviewer-036-070
+q040-1,"売上80,000円／売上原価80,000円を消去",match,商品は全て外部販売済み。,reviewer-036-070
+q040-2,"買掛金35,000円／売掛金35,000円を相殺",match,同一内部残高が決算日に一致。,reviewer-036-070
+q040-3,"親会社分8,000円、外部株主分2,000円",match,親会社持分80%。,reviewer-036-070
+q041-1,"未実現利益1,500円（(30,000−24,000)×25%）",match,期末在庫の売価比率25%。,reviewer-036-070
+q041-2,"NCI帰属利益の減少600円（3,000×20%）",match,上流取引。下流取引ではこのNCI調整にならない。,reviewer-036-070
+q041-3,"土地を15,000円減額（95,000−80,000）",match,親会社から子会社への売却、期末保有。,reviewer-036-070
+q042-1,"NCI帰属利益10,000円（40,000×25%）",match,"修正後利益40,000円を持分配分。",reviewer-036-070
+q042-2,"期末NCI40,000円（32,000+10,000−2,000）",match,"配当8,000円のうちNCI比率25%分を減算。",reviewer-036-070
+q042-3,"のれん8,000円、NCI20,000円",match,取得日・簿価＝時価の単純ケース。,reviewer-036-070
+q043-1,"のれん8,000円、NCI20,000円",match,取得日、簿価＝時価。,reviewer-036-070
+q043-2,"連結当期純利益79,200円（NCI配分前）",match,設問の通常販管費にのれん償却800円を加算。,reviewer-036-070
+q043-3,"連結資産397,200円",match,"現金300,000+商品90,000+償却後のれん7,200。",reviewer-036-070
+q044-1,"売上原価70,000円（100,000−30,000）",match,三分法、期首商品なし。,reviewer-036-070
+q044-2,"当期純利益95,000円",match,指定された収益・費用のみを使用。,reviewer-036-070
+q044-3,"前払家賃5,000円、当期家賃費用15,000円",match,"翌月分5,000円を除外。",reviewer-036-070
+q045-1,"売上総利益310,000円（600,000−10,000−280,000）",match,返品控除後の純売上高で計算。,reviewer-036-070
+q045-2,"経常利益157,000円（160,000+5,000−8,000）",match,受取・支払利息を営業外損益とする例。,reviewer-036-070
+q045-3,"当期純利益112,700円（161,000−48,300）",match,"税額48,300円は教材上の仮定。",reviewer-036-070
+q046-1,"流動資産合計260,000円",match,提示された現金・売掛金・商品を合算。,reviewer-036-070
+q046-2,"純資産合計220,000円",match,資本金・利益剰余金・評価差額金の合計。,reviewer-036-070
+q046-3,"期末利益剰余金10,000円（20,000+15,000−25,000）",match,配当は費用ではなく利益剰余金の減少。,reviewer-036-070
+q047-1,"当期製造原価60,000円",match,直接材料・直接労務・製造間接費を合算。,reviewer-036-070
+q047-2,"単位原価600円/個（60,000÷100）",match,完成数量100個。,reviewer-036-070
+q047-3,"期末製品24,000円、売上原価36,000円",match,完成100個、販売60個、単位原価600円。,reviewer-036-070
+q048-1,"現金80,000／資本金40,000・資本準備金40,000",match,設問の払込額を半分ずつ計上。,reviewer-036-070
+q048-2,"売上原価12,000円、期末商品24,000円",match,"FIFO、旧在庫だけで販売12個を賄う。諸掛込み新層16,000円。",reviewer-036-070
+q048-3,"未実現利益5,000円（(45,000−30,000)×1/3）",match,親会社から子会社への下流取引。,reviewer-036-070
+q049-1,"製造原価60,000円（30,000+20,000+10,000）",match,広告費なしの条件。広告費など販売活動の費用は製造原価に含めない。,reviewer-036-070
+q049-2,"単位原価600円/個（60,000÷100）",match,完成100個、仕損なし。,reviewer-036-070
+q049-3,"売上原価36,000円、期末製品24,000円",match,完成100、販売60、単位原価600円。,reviewer-036-070
+q050-1,"材料実際購入単価210円/kg（(100,000+5,000)÷500）",match,購入副費を材料取得原価に含める条件。,reviewer-036-070
+q050-2,"購入副費差異1,000円不利（5,000−8×500）",match,予定副費率8円/kg、受入500kg。,reviewer-036-070
+q050-3,"消費原価67,200円、期末材料37,800円",match,"予定単価208円/kg、差異1,000円を数量按分320/500・180/500。",reviewer-036-070
+q051-1,"直接労務費112,000円（80×1,400）",match,作業票で製品へ直接追跡できる。,reviewer-036-070
+q051-2,"間接労務費26,000円（20×1,300）、製造間接費へ振替",match,清掃時間は個別製品へ直接追跡しない。,reviewer-036-070
+q051-3,"予定労務費74,250円（45×1,650）",match,予定賃率を使う条件。,reviewer-036-070
+q052-1,"実際配賦額60,000円（450,000÷300×40）",match,実際配賦率を使う条件。,reviewer-036-070
+q052-2,"柔軟予算600,000円（400,000+800×250）",match,固定費は該当範囲で一定、変動費率800円/時。,reviewer-036-070
+q052-3,広告費は製造間接費に含めない,match,本社営業部の広告費は販売活動の期間費用。,reviewer-036-070
+q053-1,専用工具償却は部門個別費、工場保険は部門共通費,match,組立部専用と工場全体の費用を区別。,reviewer-036-070
+q053-2,"直接配賦額：製造部門1 40,000円、製造部門2 50,000円",match,補助部門へのサービス分を無視し40:50を90%で按分。,reviewer-036-070
+q053-3,"階梯式：Aから加工20,000・組立10,000・B10,000。B90,000を30:60で配り、最終加工50,000・組立70,000円。",match,Aを先に閉鎖し、BからAへ再配賦しない。純粋相互配賦の連立方程式を要求する設問ではない。,reviewer-036-070
+q054-1,"指図原価101,000円（70,000+8×2,000+15,000）",match,与件の配賦済み間接費をそのまま含める。,reviewer-036-070
+q054-2,"正常仕損回収額控除後の単位原価4,000円/台（(150,000−6,000)÷36）",match,"良品36台、回収価値6,000円。",reviewer-036-070
+q054-3,"製品92,000円、期末仕掛品38,000円",match,完成・未完成指図の原価振替。,reviewer-036-070
+q055-1,"平均材料単価100円（(20,000+80,000)÷1,000）",match,平均法の分子・分母に期首と当期分を含む。,reviewer-036-070
+q055-2,加工費換算量30個分（120×25%）,match,期末仕掛品120個、加工進捗25%。,reviewer-036-070
+q055-3,当月着手・完成560個（650−90）,match,完成650個に期首仕掛品90個を含む。,reviewer-036-070
+q056-1,材料換算量200個分,match,材料を始点で全量投入済み。,reviewer-036-070
+q056-2,加工換算量90個分（150×60%）,match,加工進捗60%。,reviewer-036-070
+q056-3,"加工費単位原価45円/完成品換算個（31,500÷(600+200×50%)）",match,分母は700換算個。,reviewer-036-070
+q057-1,材料未投入,match,加工進捗40%は、50%地点での材料一括投入より前。,reviewer-036-070
+q057-2,"等価一単位750円（120,000÷(80×1+40×2)）",match,"A 750円、B 1,500円、総額120,000円で照合。",reviewer-036-070
+q057-3,"完成品単価500円（(180,000+120,000)÷600）",match,前工程費を次工程原価へ累加。,reviewer-036-070
+q058-1,"当期製品製造原価87,000円（8,000+92,000−13,000）",match,期末仕掛品を控除。,reviewer-036-070
+q058-2,"売上原価54,000円、期末製品18,000円",match,単位原価600円、90/120販売。,reviewer-036-070
+q058-3,工場機械の減価償却費が製造原価に入る,match,販売員給与の販売活動分は期間費用。,reviewer-036-070
+q059-1,"予定配賦率2,000円/機械時間（900,000÷450）",match,予算と予定基準量が同じ期間。,reviewer-036-070
+q059-2,"配賦720,000円、未配賦差異95,000円不利",match,"1,800×400、実際815,000。",reviewer-036-070
+q059-3,"不利差異32,000円を売上原価へ加算",match,売上原価加減法。,reviewer-036-070
+q060-1,"材料価格差異1,600円不利（(520−500)×80）",match,価格差異に実際数量80kgを使う。,reviewer-036-070
+q060-2,"材料数量差異2,000円不利（(125−120)×400）",match,標準許容量は40×3=120kg。,reviewer-036-070
+q060-3,"標準原価350,000円。パーシャルは実際投入384,500・標準振替350,000・総差異34,500不利。シングルは標準振替350,000、内訳:材料価格11,000有利・数量20,000不利・賃率5,500不利・時間10,000不利・間接費10,000不利=34,500不利。",match,パーシャル/シングルとも同一データ・完成品100個。設問では部分比較で、各プランの仕掛品投入・完成振替・差異処理を区別。,reviewer-036-070
+q061-1,"標準数量180kg、価格差異1,140円不利、数量差異800円不利、合計1,940円不利",match,"実際190kg×86=16,340、標準180kg×80=14,400。",reviewer-036-070
+q061-2,"価格差異1,000円有利",match,数量差異の標準許容量は与えられていないため算定対象外。,reviewer-036-070
+q061-3,"数量差異3,000円有利（(実際−標準)−12kg×250）",match,数量差異のみ。品質・手直し等は別途確認。,reviewer-036-070
+q062-1,"労務費差異60,000円不利",match,"標準費960,000円、実際費1,020,000円。",reviewer-036-070
+q062-2,"標準配賦額172,800円、実際との差17,200円",match,標準配賦率180円×960時間。,reviewer-036-070
+q062-3,"操業度差異105,000円（505,000−400,000の照合）",match,定額配賦率・基準操業度の設問。,reviewer-036-070
+q063-1,"営業利益60,000円（限界利益360,000−固定費300,000）",match,600個、変動費率等が一定、税引前。,reviewer-036-070
+q063-2,目標利益条件の理論交点約631.58個、整数なら632個へ切上げ,match,売価・変動費一定、整数個で不足を避ける。,reviewer-036-070
+q063-3,安全余裕200個、率28.57%（200÷実際販売700）,match,設問が指定する実際販売数量を分母にする。,reviewer-036-070
+q064-1,"期末在庫に繰り延べられる固定製造費40,000円（100×400）",match,配賦は生産500個基準。,reviewer-036-070
+q064-2,"全部原価計算利益が27,000円高い",match,"期末繰延固定費が期首在庫から払い出された額を27,000円上回る。",reviewer-036-070
+q064-3,販売費は棚卸資産に含めない,match,製造費か販売費かも分類する。,reviewer-036-070
+q065-1,"低操業点で固定費140,000円（260,000−300×400）",match,高低点の二点で推定式を検算。,reviewer-036-070
+q065-2,"目標利益達成数量950個、売上1,425,000円",match,"限界利益1,000円/個、固定費500,000、目標利益450,000。",reviewer-036-070
+q065-3,安全余裕200個、率約28.57%（200÷700）,match,安全余裕率は実際売上が損益分岐まで下がる幅の指標。,reviewer-036-070
+q065-4,"固定的部分20,000円、変動的部分60,000円、合計80,000円",match,費目別精査法。契約内訳の基本料と使用量料を分ける。,reviewer-036-070
+q066-1,"単位原価600円、売上原価36,000円、期末製品24,000円、売上総利益24,000円",match,"製造原価60,000円、完成100・販売60。",reviewer-036-070
+q066-2,"材料価格差異10,500円不利、数量差異5,000円不利、合計15,500円不利",match,"標準数量1,000kg、実際1,050kg。",reviewer-036-070
+q066-3,"限界利益312,000円、営業利益72,000円",match,"650×480−240,000。",reviewer-036-070
+q067-1,"仕入 商品88,000/普通預金88,000; 売上 現金50,400・売掛金33,600/売上84,000; 原価振替55,000; 備品売却: 預金38,000+累計98,000+売却損4,000=備品140,000; 家賃18,500; 保険27,000.",match,"仕入32×2,750; 販売20×4,200 (12現金、8掛け); 売却帳簿価額42,000; 当日までの償却済み。",reviewer-036-070
+q067-2,"売上84,000円、売上原価55,000円、期末12個/33,000円、粗利29,000円",match,"仕入原価88,000=売上原価55,000+期末商品33,000。",reviewer-036-070
+q067-3,"前払保険22,500円、未払光熱6,300円、税等考慮前損失4,300円、普通預金324,500円、資産464,000円=負債6,300+純資産457,700円.",match,6か月保険、4月分費用1か月; 売却後減価償却ほか追加調整なし。,reviewer-036-070
+q068-1,"仕入120,000; 売上312,000・返品26,000; 純売上286,000; FIFO原価122,000; 期末48,000; 引当追加5,780; 純売掛277,420円.",match,"返品4個は当期仕入層原価12,000を戻す。貸倒率3%、既存貸倒引当金2,800。",reviewer-036-070
+q068-2,"取得純資産760,000、のれん36,000、NCI266,000; 未実現利益10,000; NCI利益38,500; 配当14,000; 期末NCI290,500円.",match,65%取得、上流販売、期末在庫25%。,reviewer-036-070
+q068-3,"仕入710,400; 期末買掛724,800/損失14,400; 翌期決済715,200/利益9,600円.",match,"USD4,800、仕入時148円・決算151円・翌期決済149円。",reviewer-036-070
+q069-1,"指図原価221,400円、単位1,845円、売上原価166,050円、期末製品55,350円.",match,"180kg×360、54h×1,800、間接費54h×1,100、完成120・出荷90。",reviewer-036-070
+q069-2,"材料/加工換算量1,200/1,020; 単価各200円; 完成360,000、期末仕掛84,000; 合計444,000円.",match,平均法、材料始点投入、期末仕掛300個・加工進捗40%。,reviewer-036-070
+q069-3,"材料価格11,200不利・数量10,000不利=21,200不利; 賃率9,500有利・時間16,000不利=6,500不利; 計27,700不利.",match,"材料標準1.8kg/個・250円、労務0.3h/個・1,600円。",reviewer-036-070
+q070-1,"大問1:売上90,000、FIFO原価50,400、期末27,000円。大問2:開始ROU/負債990,000、利息30,000、元本330,000、償却330,000、期末各660,000円.",match,"2027年度想定の借手リース、与件の利息総額90,000を3年へ定額配分。",reviewer-036-070
+q070-2,"純資産600,000、のれん8,000、NCI180,000、取得消去608,000; 未実現利益15,000; NCI利益25,500、配当6,000、期末NCI199,500円.",match,親会社70%、上流在庫取引。,reviewer-036-070
+q070-3,"材料差異10,450有利; 労務差異13,250有利; 全部原価損失75,000・直接原価損失180,000、差105,000; BEP600個/1,920,000円.",match,450個生産・販売、標準差異; 期末150個、固定製造費配賦率700円。,reviewer-036-070
